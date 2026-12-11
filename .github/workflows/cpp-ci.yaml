@@ -1,3 +1,4 @@
+
 name: C++ CI Pipeline
 
 on:
@@ -17,10 +18,10 @@ jobs:
 
       - name: Compile All C++ Files
         run: |
-          for file in *.cpp; do
+          find . -name "*.cpp" -print0 | while IFS= read -r -d '' file; do
             echo "Compiling $file"
-            g++ -std=c++17 -Wall -Wextra -pedantic "$file" -o "${file%.cpp}"
+            g++ -std=c++17 -Wall -Wextra -pedantic "$file" -o /tmp/test-program
           done
 
       - name: Compilation Successful
-        run: echo "C++ code compiled successfully!"
+        run: echo "All C++ files compiled successfully!"
