@@ -1,0 +1,41 @@
+
+# Compiled executable files
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.a
+
+# Debug files
+*.pdb
+*.ilk
+*.idb
+
+# VS Code settings (optional)
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+
+# Build directories
+build/
+bin/
+Debug/
+Release/
+
+# C++ cache files
+*.gch
+*.pch
