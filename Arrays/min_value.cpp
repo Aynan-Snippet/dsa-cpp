@@ -1,5 +1,7 @@
 
 #include <iostream>
+#include <climits>  // Provides INT_MIN and INT_MAX
+
 using namespace std;
 
 int main()
